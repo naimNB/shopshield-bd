@@ -2,8 +2,8 @@
 
 **Project:** ShopShield BD — AI-Powered Purchase Promise & Payment Safety Assistant  
 **Event:** YUNet AIgnite Buildathon 2026  
-**Repository:** [https://github.com/naimNB/shopshield-bd](https://github.com/naimNB/shopshield-bd)  
-**Author:** naimNB  
+**Repository:** [https://github.com/bynaim/shopshield-bd](https://github.com/bynaim/shopshield-bd)  
+**Author:** bynaim  
 
 ---
 
