@@ -1,6 +1,6 @@
 # 🚀 Vercel Production Deployment Guide — ShopShield BD
 
-This guide outlines the production deployment of **ShopShield BD** onto Vercel using the monorepo repository ([https://github.com/naimNB/shopshield-bd](https://github.com/naimNB/shopshield-bd)).
+This guide outlines the production deployment of **ShopShield BD** onto Vercel using the monorepo repository ([https://github.com/bynaim/shopshield-bd](https://github.com/bynaim/shopshield-bd)).
 
 Because ShopShield BD consists of a React 19 frontend and a FastAPI Python backend, it is deployed as **two decoupled Vercel projects** connected to the same GitHub repository:
 
@@ -15,7 +15,7 @@ Because ShopShield BD consists of a React 19 frontend and a FastAPI Python backe
 
 ### 1. Create Project in Vercel Dashboard
 1. Go to your [Vercel Dashboard](https://vercel.com/dashboard) and click **Add New...** → **Project**.
-2. Select your repository: `naimNB/shopshield-bd`.
+2. Select your repository: `bynaim/shopshield-bd`.
 3. In **Project Name**, enter: `shopshield-bd`.
 
 ### 2. Configure Build & Root Directory
@@ -45,7 +45,7 @@ Click **Deploy**. Once built, your frontend will be available at:
 
 ### 1. Create Project in Vercel Dashboard
 1. Go to your [Vercel Dashboard](https://vercel.com/dashboard) and click **Add New...** → **Project**.
-2. Select the same repository: `naimNB/shopshield-bd`.
+2. Select the same repository: `bynaim/shopshield-bd`.
 3. In **Project Name**, enter: `shopshield-bd-api`.
 
 ### 2. Configure Build & Root Directory
