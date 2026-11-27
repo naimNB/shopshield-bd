@@ -2,7 +2,7 @@
 
 **Hackathon:** YUNet AIgnite Buildathon 2026  
 **Track:** AI for Consumer Protection & Digital Commerce Safety  
-**Project Lead:** naimNB  
+**Project Lead:** bynaim  
 **Date:** November 2026  
 
 ---
