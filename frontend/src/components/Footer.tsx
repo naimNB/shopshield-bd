@@ -93,7 +93,7 @@ export const Footer: React.FC = () => {
               </li>
               <li className="pt-1">
                 <a
-                  href="https://github.com/bynaim/shopshield-bd"
+                  href="https://github.com/naimNB/shopshield-bd"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-teal-400 flex items-center space-x-1 text-slate-300 transition-colors"
