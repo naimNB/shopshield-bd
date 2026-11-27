@@ -171,7 +171,7 @@ export const Navbar: React.FC = () => {
 
             {/* GitHub Repo */}
             <a
-              href="https://github.com/naimNB/shopshield-bd"
+              href="https://github.com/bynaim/shopshield-bd"
               target="_blank"
               rel="noopener noreferrer"
               className="p-1.5 text-slate-400 hover:text-white transition-colors focus-visible:ring-2 focus-visible:ring-teal-400 rounded-lg"
@@ -270,7 +270,7 @@ export const Navbar: React.FC = () => {
               <span>Server: {backendStatus === 'healthy' ? t('serverOnline') : t('serverOffline')}</span>
             </div>
             <a
-              href="https://github.com/naimNB/shopshield-bd"
+              href="https://github.com/bynaim/shopshield-bd"
               target="_blank"
               rel="noopener noreferrer"
               className="text-slate-300 hover:text-white"
