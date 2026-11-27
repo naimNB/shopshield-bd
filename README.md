@@ -159,7 +159,7 @@ shopshield-bd/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/naimNB/shopshield-bd.git
+git clone https://github.com/bynaim/shopshield-bd.git
 cd shopshield-bd
 ```
 
@@ -284,4 +284,4 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## 👤 Author
 
-Developed by **[naimNB](https://github.com/naimNB)** for the **YUNet AIgnite Buildathon 2026**.
+Developed by **[bynaim](https://github.com/bynaim)** for the **YUNet AIgnite Buildathon 2026**.
